@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>MAHEE — VLOG</title>
+
+  <link rel="preconnect" href="https://www.tiktok.com">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Background -->
+  <div class="bg"></div>
+  <div class="noise"></div>
+
+  <!-- Loading -->
+  <div id="loader">
+    <div class="loader-logo">
+      <span>MAHEE</span>
+      <small>VLOG EXPERIENCE</small>
+    </div>
+
+    <div class="loading-bar">
+      <div class="loading-progress"></div>
+    </div>
+  </div>
+
+
+  <!-- HEADER -->
+
+  <header class="header">
+
+    <div class="brand">
+      <div class="brand-dot"></div>
+
+      <div>
+        <h1>MAHEE</h1>
+        <span>VISUAL VLOG</span>
+      </div>
+    </div>
+
+
+    <div class="header-right">
+
+      <div class="content-count">
+        <span id="totalCount">0</span>
+        <small>STORIES</small>
+      </div>
+
+      <button id="themeBtn" class="icon-btn">
+        ☼
+      </button>
+
+    </div>
+
+  </header>
+
+
+  <!-- HERO -->
+
+  <section class="hero">
+
+    <div class="hero-content">
+
+      <div class="live-pill">
+        <span class="live-dot"></span>
+        DIGITAL VLOG ARCHIVE
+      </div>
+
+      <h2>
+        Moments.
+        <br>
+        <span>Stories.</span>
+        <br>
+        Memories.
+      </h2>
+
+      <p>
+        Explore the complete visual journey.
+        Every video and every moment in one cinematic experience.
+      </p>
+
+      <div class="hero-stats">
+
+        <div>
+          <strong id="videoCount">0</strong>
+          <span>VIDEOS</span>
+        </div>
+
+        <div>
+          <strong id="photoCount">0</strong>
+          <span>PHOTOS</span>
+        </div>
+
+        <div>
+          <strong>2026</strong>
+          <span>ARCHIVE</span>
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <div class="scroll-indicator">
+
+      <span>SCROLL TO EXPLORE</span>
+
+      <div class="scroll-line"></div>
+
+    </div>
+
+  </section>
+
+
+  <!-- FILTER -->
+
+  <section class="explore-section">
+
+    <div class="section-top">
+
+      <div>
+        <span class="eyebrow">THE COLLECTION</span>
+
+        <h3>Latest Stories</h3>
+      </div>
+
+
+      <div class="filters">
+
+        <button class="filter active" data-filter="all">
+          All
+        </button>
+
+        <button class="filter" data-filter="video">
+          Videos
+        </button>
+
+        <button class="filter" data-filter="photo">
+          Photos
+        </button>
+
+      </div>
+
+    </div>
+
+
+    <!-- SEARCH -->
+
+    <div class="search-wrap">
+
+      <span>⌕</span>
+
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Search stories..."
+      >
+
+    </div>
+
+
+    <!-- VIDEO GRID -->
+
+    <div id="vlogGrid" class="vlog-grid"></div>
+
+
+    <!-- LOAD MORE -->
+
+    <div class="load-area">
+
+      <button id="loadMore" class="load-more">
+        LOAD MORE STORIES
+        <span>↓</span>
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- MODAL -->
+
+  <div id="viewer" class="viewer">
+
+    <div class="viewer-bg"></div>
+
+    <div class="viewer-box">
+
+      <button id="closeViewer" class="close-viewer">
+        ✕
+      </button>
+
+
+      <button id="prevStory" class="nav-story prev">
+        ←
+      </button>
+
+
+      <div class="viewer-content">
+
+        <div id="tiktokPlayer" class="player"></div>
+
+      </div>
+
+
+      <button id="nextStory" class="nav-story next">
+        →
+      </button>
+
+
+      <div class="viewer-footer">
+
+        <div>
+
+          <span id="viewerType">
+            VIDEO STORY
+          </span>
+
+          <h4 id="viewerTitle">
+            Mahee Visual Story
+          </h4>
+
+        </div>
+
+
+        <div class="story-number">
+
+          <span id="currentStory">
+            01
+          </span>
+
+          /
+
+          <span id="storyTotal">
+            00
+          </span>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    <div class="footer-brand">
+
+      <strong>MAHEE</strong>
+
+      <span>VISUAL ARCHIVE</span>
+
+    </div>
+
+
+    <p>
+      A collection of stories, moments and memories.
+    </p>
+
+
+    <div class="footer-year">
+      © 2026
+    </div>
+
+  </footer>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
